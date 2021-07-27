@@ -1,1 +1,1 @@
-https://trim21.github.io/sci-hub-p2p/ 
+https://github.com/Trim21/sci-hub-p2p/tree/master/docs
